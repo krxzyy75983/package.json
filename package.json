@@ -1,9 +1,13 @@
-
 {
+  "name": "midnight-lobby-bot",
+  "version": "1.0.0",
+  "main": "index.js",
   "scripts": {
-    "start": "bun run index.tsx"
+    "start": "node index.js"
   },
   "dependencies": {
     "discord.js": "^14.0.0"
   }
 }
+
+
